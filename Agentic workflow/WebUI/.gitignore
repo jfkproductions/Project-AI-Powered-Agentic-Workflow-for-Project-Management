@@ -1,0 +1,10 @@
+# WebUI — local-only educational prototype; nothing secret is committed.
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.runtime/
+__pycache__/
+*.pyc
+*.log

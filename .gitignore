@@ -1,0 +1,30 @@
+.ignore
+
+# Submission output
+Submission/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.*
+
+# Secrets
+secrets.json
+config.local.*
+credentials.json
+
+# Build Output
+dist/
+build/
+
+# Logs
+*.log

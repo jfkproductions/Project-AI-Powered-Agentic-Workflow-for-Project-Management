@@ -1,0 +1,4 @@
+﻿Prompt: What is the Capital of France?
+Response:
+The capital of France is Paris.
+Knowledge source: the model used general knowledge learned during training. The agent supplied no external knowledge or system prompt.

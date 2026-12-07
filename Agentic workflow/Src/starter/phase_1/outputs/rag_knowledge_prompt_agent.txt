@@ -1,0 +1,7 @@
+﻿Knowledge chunks: 221
+Prompt: What is the podcast that Clara hosts about?
+Response:
+Dear students, a knowledge-based assistant.
+
+Based on the provided information, Clara's podcast, titled **"Crosscurrents"**, explores the intersection of science, culture, and ethics. The show features interviews with a diverse range of guests, including researchers, engineers, artists, and activists, such as marine ecologists, AI ethicists, and digital archivists preserving endangered languages.
+Knowledge check: the response should identify the podcast as 'Crosscurrents' from the retrieved knowledge chunk.

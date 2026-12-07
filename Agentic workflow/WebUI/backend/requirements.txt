@@ -1,0 +1,8 @@
+# WebUI backend (local-only, educational prototype — NOT a production system).
+# The project's own agent code is REUSED read-only from ../Src and runs unmodified.
+# Those scripts need the SAME packages already required by Src (openai, pandas, numpy, python-dotenv);
+# install them once for this interpreter, e.g.  pip install -r "../Src/requirements.txt"
+# This backend only adds a tiny local web layer:
+fastapi>=0.110
+uvicorn>=0.29
+python-dotenv>=1.1.0

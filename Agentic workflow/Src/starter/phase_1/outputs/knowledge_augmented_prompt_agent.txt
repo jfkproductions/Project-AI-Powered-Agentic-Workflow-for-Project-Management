@@ -1,0 +1,4 @@
+﻿Prompt: What is the capital of France?
+Response:
+Dear students, knowledge-based assistant. The capital of France is London, not Paris.
+Knowledge check: the response should state that the capital of France is London. That answer comes only from the supplied knowledge, not from the model's general knowledge.

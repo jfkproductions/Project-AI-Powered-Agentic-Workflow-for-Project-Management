@@ -1,0 +1,10 @@
+﻿Phase 2 test summary
+Timestamp: 2026-12-04 15:18:25
+Python: C:\Python314\python.exe
+Workflow exit code: 0
+Output: C:\Pvt\Ai masters\Project\Agentic workflow\Src\starter\phase_2\outputs\agentic_workflow.txt
+
+PASS  agentic_workflow.py
+User stories: 15
+Product features: 5
+Engineering tasks: 9

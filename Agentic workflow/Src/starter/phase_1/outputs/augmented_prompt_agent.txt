@@ -1,0 +1,5 @@
+﻿Prompt: What is the capital of France?
+Response:
+Dear students,  
+The capital of France is Paris.
+Explanation: the agent used general model knowledge, but the system prompt changed the tone and structure. The response should adopt the college-professor persona and start with 'Dear students,'.
