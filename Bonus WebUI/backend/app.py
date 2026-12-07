@@ -42,8 +42,8 @@ from pydantic import BaseModel
 # --------------------------------------------------------------------------- #
 # Paths - everything WebUI writes stays OUTSIDE Src.
 # --------------------------------------------------------------------------- #
-WEBUI_ROOT = Path(__file__).resolve().parent.parent            # .../Agentic workflow/WebUI
-PROJECT_ROOT = WEBUI_ROOT.parent                               # .../Agentic workflow
+WEBUI_ROOT = Path(__file__).resolve().parent.parent            # repo/Bonus WebUI
+PROJECT_ROOT = WEBUI_ROOT.parent                               # repo root
 SRC_ROOT = PROJECT_ROOT / "Src"                                # read-only
 PHASE1_DIR = SRC_ROOT / "starter" / "phase_1"                  # read-only
 PHASE2_DIR = SRC_ROOT / "starter" / "phase_2"                  # read-only
@@ -424,14 +424,10 @@ def source(path: str) -> Dict[str, str]:
 def assignment() -> Dict[str, Any]:
     docs: List[Dict[str, str]] = []
     extra = [
+        (PROJECT_ROOT / "README.md", "Repo README", "Project"),
         (SRC_ROOT / "README.md", "Src README", "Project"),
-        (SRC_ROOT / "project_overview.md", "project_overview", "Project"),
         (SRC_ROOT / "starter" / "README.md", "starter README", "Project"),
-        (SRC_ROOT / "starter" / "reflection.md", "reflection.md", "Reflection"),
-        (SRC_ROOT / "starter" / "implementation.md", "implementation.md", "Design record"),
-        (SRC_ROOT / "starter" / "checklist.md", "checklist.md", "Checklist"),
-        (SRC_ROOT / "starter" / "phase_1" / "README.md", "Phase 1 README", "Phase 1"),
-        (SRC_ROOT / "starter" / "phase_2" / "README.md", "Phase 2 README", "Phase 2"),
+        (PROJECT_ROOT / "reflection.md", "reflection.md", "Reflection"),
         (PHASE2_DIR / "Product-Spec-Email-Router.txt", "Product-Spec-Email-Router.txt", "Product spec"),
     ]
     for path, title, group in extra:

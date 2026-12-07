@@ -5,7 +5,7 @@ These deterministic checks use fake OpenAI clients. They do not call the live AP
 ## Run
 
 ```powershell
-cd "C:\Pvt\Ai masters\Project\Agentic workflow\Src"
+cd "C:\Pvt\Ai masters\Project-AI-Powered-Agentic-Workflow-for-Project-Management\Src"
 
 python .\validation\test_phase1_agents.py
 python .\validation\test_phase2_workflow.py

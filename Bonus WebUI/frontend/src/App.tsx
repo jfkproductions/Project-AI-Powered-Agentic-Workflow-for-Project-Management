@@ -190,7 +190,7 @@ function Overview({ config }: { config: AppConfig | null }) {
       <div className="card p-6">
         <h3 className="font-semibold">Run it locally</h3>
         <Code>{`# Backend (reuses your unmodified Src scripts read-only)
-cd "C:\\Pvt\\Ai masters\\Project\\Agentic workflow\\WebUI\\backend"
+cd "C:\\Pvt\\Ai masters\\Project-AI-Powered-Agentic-Workflow-for-Project-Management\\Bonus WebUI\\backend"
 pip install -r requirements.txt            # tiny web layer
 pip install -r "..\\..\\Src\\requirements.txt"   # openai, pandas, numpy, python-dotenv (once)
 uvicorn app:app --host 127.0.0.1 --port 8000
@@ -390,7 +390,7 @@ function Assignment() {
       </aside>
       <div className="card p-5">
         <h2 className="text-xl font-bold">Assignment & documentation</h2>
-        <p className="mt-1 text-xs text-slate-500">Read-only, from <code className="font-mono">Src/README.md</code>, <code className="font-mono">starter/reflection.md</code>, phase READMEs, <code className="font-mono">checklist.md</code>, etc. University-assignment framing.</p>
+        <p className="mt-1 text-xs text-slate-500">Read-only, from <code className="font-mono">Src/README.md</code>, <code className="font-mono">starter/reflection.md</code>, <code className="font-mono">Product-Spec-Email-Router.txt</code>, etc. University-assignment framing.</p>
         {current ? (<><h3 className="mt-3 text-lg font-semibold">{current.title}</h3><Code>{current.content}</Code></>) : <p className="mt-3 text-sm text-slate-500">Loading…</p>}
       </div>
     </section>

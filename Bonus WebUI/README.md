@@ -1,4 +1,4 @@
-# WebUI — Agentic Workflow Lab
+# Bonus WebUI — Agentic Workflow Lab
 
 > **Educational prototype — NOT a production system.**
 > Local-only, single-user, no auth, no database, no rate limiting, no guarantees.
@@ -7,7 +7,7 @@
 
 A simple, professional-looking **frontend + API** to **call and test** your existing
 agentic-workflow calls, **prove you can run them**, and **read the output on screen** —
-while keeping `C:\Pvt\Ai masters\Project\Agentic workflow\Src` **working and unchanged**.
+while keeping `C:\Pvt\Ai masters\Project-AI-Powered-Agentic-Workflow-for-Project-Management\Src` **working and unchanged**.
 
 - **Frontend:** React + Vite + TypeScript + Tailwind (`frontend/`).
 - **Backend:** tiny local **FastAPI** (`backend/app.py`, single file) on `http://127.0.0.1:8000`.
@@ -55,13 +55,13 @@ Prereqs: **Node v26 + npm**, **Python 3.11+** (this machine: `python`, Python 3.
 
 ```powershell
 # 1) Backend
-cd "C:\Pvt\Ai masters\Project\Agentic workflow\WebUI\backend"
+cd "C:\Pvt\Ai masters\Project-AI-Powered-Agentic-Workflow-for-Project-Management\Bonus WebUI\backend"
 pip install -r requirements.txt                 # tiny local web layer
 pip install -r "..\..\Src\requirements.txt"     # openai, pandas, numpy, python-dotenv (once; does NOT modify Src)
 python -m uvicorn app:app --host 127.0.0.1 --port 8000
 
 # 2) Frontend (another terminal)
-cd "C:\Pvt\Ai masters\Project\Agentic workflow\WebUI\frontend"
+cd "C:\Pvt\Ai masters\Project-AI-Powered-Agentic-Workflow-for-Project-Management\Bonus WebUI\frontend"
 npm install
 npm run dev                                      # http://127.0.0.1:5173
 ```
@@ -110,7 +110,7 @@ never the browser.
 - `POST /api/phase2/run` `{ "workflow_prompt": "..." }` - **run Phase-2 as-is**; adds `sections{user_stories,product_features,engineering_tasks,failure_summary}`.
 - `GET /api/phase2/default-prompt`, `GET /api/phase2/spec`.
 - `GET /api/outputs`, `GET /api/outputs/{name}` — list/read saved written output files (WebUI-local only).
-- `GET /api/source?path=...`, `GET /api/assignment` — read-only source + assignment docs (`Src/README.md`, `starter/reflection.md`, phase READMEs, `checklist.md`, `Product-Spec-Email-Router.txt`, …; `.env`/secrets excluded).
+- `GET /api/source?path=...`, `GET /api/assignment` — read-only source + assignment docs (`Src/README.md`, `starter/reflection.md`, `Product-Spec-Email-Router.txt`, `reflection.md`, …; `.env`/secrets excluded).
 - No offline mock.
 
 ### Output written to file
@@ -127,8 +127,7 @@ Every run writes captured output to `WebUI/.runtime/outputs/<id>-<UTCtimestamp>.
   `sample_command`, example, *what you should see*, **read-only source**, **Run**, live output.
 - **Phase-2** — `--workflow-prompt`, default, product spec, plan→route→generate→evaluate→assemble, sections.
 - **Saved outputs** — written files.
-- **Assignment** — read-only `Src/README`, `starter/README`, `reflection.md`, phase READMEs,
-  `checklist.md`, `Product-Spec-Email-Router.txt`, and retained overview material.
+- **Assignment** — read-only `Src/README`, `starter/README`, `reflection.md`, `Product-Spec-Email-Router.txt`, product overview.
 - **Source** — read-only viewer for `base_agents.py`, `agentic_workflow.py`, the seven scripts, spec.
 - **Architecture** — C4 + `WebUI`↔`Src` boundary + why `Src` is unchanged.
 
@@ -147,5 +146,5 @@ No offline mock. For real or **submission** outputs, use `Src`'s own unmodified 
 
 ## Scope boundaries
 
-WebUI adds **only** new files under `C:\Pvt\Ai masters\Project\Agentic workflow\WebUI\`.
-It **never** modifies, adds, renames, or deletes anything in `C:\Pvt\Ai masters\Project\Agentic workflow\Src`.
+WebUI adds **only** new files under `C:\Pvt\Ai masters\Project-AI-Powered-Agentic-Workflow-for-Project-Management\Bonus WebUI\`.
+It **never** modifies, adds, renames, or deletes anything in `C:\Pvt\Ai masters\Project-AI-Powered-Agentic-Workflow-for-Project-Management\Src`.
